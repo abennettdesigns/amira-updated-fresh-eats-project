@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Eats</title>
+    <!-- Font Awesome for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts (optional) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Header with Hamburger Menu -->
+<header>
+    <div class="container header-container">
+      <img src="images/fresh-eats-logo_720 1.png" alt="logo">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#">How It Works</a></li>
+                <li><a href="#">Choose a Plan</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Follow Us</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Homepage Title Section -->
+    <section class="hero">
+        <h2>Dinner’s On Us!</h2>
+        <p>Choose fresh, healthy meals delivered straight to your door.</p>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <h3>How It Works</h3>
+        <div class="steps">
+            <div class="step">
+                <span class="icon">&#9633;</span>
+                <p><span class="bold">Pick Your Plan</span> – Choose the meals that fit your taste and schedule.</p>
+            </div>
+            <div class="step">
+                <span class="icon">&#9633;</span>
+                <p class="space"><span class="bold">Schedule Delivery</span> – Enter your location, pick a date, and set your delivery frequency.</p>
+            </div>
+            <div class="step">
+                <span class="icon">&#9633;</span>
+                <p><span class="bold">Track & Enjoy</span> – Get notifications with live tracking and enjoy your meals!</p>
+            </div>
+            
+        </div>
+        <!-- Added the semantic figure element to incorporate code best practices -->
+      <figure><img src="images/latin2.jpg" width="150" height="150" alt="latin food"></figure>
+    </section>
+
+    <!-- Plans Section -->
+    <section class="plans">
+        <h3>Choose a Plan</h3>
+        <div class="plan-cards">
+            <div class="card"> <!--Give dimensions that represent a square, but not 1000 by 1000, then resize the images themselves to match dimensions of the card, finally add in the same attributes for the width and the height. For the alt, put in an actual description of the food like "plate of mediterranean food". Add in the classes to the card in their images, change the size of the images in that folder to reflect the size that i want them to be, maybe choose 500 by 500 so it can be squared, and add the width and height attributes into each image element. Try targetting hte card in CSS and increase the padding of it so that's it's more square not rectangular. Key is to add the info from the original project that we worked so hard on to this one. -->
+               <img src="images/medi1.jpg" width="1000" height="1000" alt="Plan 1" class="card-img"> 
+                <div class="card-content">
+                    <h4>Plan 1</h4>
+                    <p>Mediterranean: Fresh, wholesome flavors from the sunny coast.</p>
+                    <button>Select</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="images/asian1.jpg" alt="Plan 2" class="card-img">
+                <div class="card-content">
+                    <h4>Plan 2</h4>
+                    <p>Asian: Bold spices, savory sauces, and vibrant dishes from Asia.</p>
+                    <button>Select</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="images/farm1.jpg" alt="Plan 3" class="card-img">
+                <div class="card-content">
+                    <h4>Plan 3</h4>
+                    <p>Farm-to-Table: Seasonal, locally sourced ingredients straight to your plate.</p>
+                    <button>Select</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="images/latin1.jpg" alt="Plan 4" class="card-img">
+                <div class="card-content">
+                    <h4>Plan 4</h4>
+                    <p>Latin Fusion: Lively Latin flavors with a modern twist.</p>
+                    <button>Select</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+     <ul class="footer">
+      <li> <a href="https://www.pinterest.com" target="_blank" aria-label="Pinterest">
+          <i class="fa-brands fa-pinterest"></i>
+        </a></li>
+
+      <li><a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a></li>
+
+      <li><a href="https://www.youtube.com" target="_blank" aria-label="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a></li>
+    </ul>
+    <div class="footer-container">
+        <p>© Fresh Eats 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

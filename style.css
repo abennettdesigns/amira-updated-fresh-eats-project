@@ -1,0 +1,303 @@
+/* You have css variables definedin your root but I do not see you using them on line 33 I showed you an example of how to use them properly. */
+:root {
+    --dark-green: #006400;
+    --medium-green: #228B22;
+    --cream: #FFFDD0;
+    --black: #000000;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #FFFDD0; /* cream */
+    color: #000000; /* black text */
+}
+
+a {
+    text-decoration: none;
+    color: #000000;
+}
+
+ul {
+    list-style: none;
+}
+
+
+header {
+    background-color: var(#006400); /* dark green */
+    color: #FFFDD0; /* cream text */
+    padding: 1rem;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: green;
+}
+
+/* Hamburger Menu */
+.menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    font-size: 1.8rem;
+    cursor: pointer;
+    display: block;
+    color: #FFFDD0;
+}
+
+.nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #006400;
+}
+
+.nav-menu ul {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-menu li {
+    border-bottom: 1px solid #228B22;
+}
+
+.nav-menu li a {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: #FFFDD0;
+}
+
+.menu-toggle:checked + .hamburger + .nav-menu {
+    display: block;
+}
+
+/* Desktop Navbar */
+@media (min-width: 768px) {
+    .hamburger {
+        display: none;
+    }
+    .nav-menu {
+        display: block;
+        position: static;
+        width: auto;
+    }
+    .nav-menu ul {
+        flex-direction: row;
+    }
+    .nav-menu li {
+        border: none;
+        margin-left: 2rem;
+    }
+}
+
+
+.hero {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #006400;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #000000;
+}
+
+/* ==============================
+   How It Works Section
+============================== */
+.how-it-works {
+    /* increased the padding bottom more */
+    padding: 3rem 1rem 3rem 1rem;
+    background: #FDFCE8;
+    background-size: cover;
+    background-position: center;
+}
+
+.how-it-works h3 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #006400;
+}
+
+.steps {
+    
+    /* added some margin bottom to seperate the image below and increased the width by 5 percent to ensure the text content stays on the same line for each step */
+    margin:0 auto 3rem;
+    width:40%;
+}
+
+.step{
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 0.3rem;
+    
+}
+.space{
+    margin-bottom: 0.5rem;
+}
+.bold{
+    font-weight: bold;
+}
+.step .icon {
+    font-size: 1.5rem;
+    color: #006400;
+    flex-shrink: 0;
+}
+figure{
+    /* centered the image below the steps, First figure out the exact size you want this image to be and then You will need to continue fixing the layout for your mobile view port and use media queries to address any distortion as the viewport gets bigger.  */
+    text-align:center;
+    /* Added so that image does not overlap image below in the mobile viewport. */
+    margin-bottom: 10rem;
+    
+}
+figure {
+    margin-bottom: 10rem; /* space below the image to prevent overlap */
+}
+
+/* Style the image inside the figure */
+figure img {
+    max-width: 100%;   /* makes image responsive */
+    height: auto;      /* keeps aspect ratio */
+    width: 400px;      /* set exact size for larger screens */
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    figure {
+        margin-bottom: 5rem; /* less space on smaller screens */
+    }
+
+    figure img {
+        width: 90%; /* image scales nicely on small screens */
+    }
+}
+
+/* Desktop How It Works */
+@media (min-width: 768px) {
+    .steps {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .step {
+        flex: 1;
+    }
+}
+
+
+/* ==============================
+   Plans Section
+============================== */
+.plans {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.plans h3 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #006400;
+}
+
+.plan-cards {
+    display: flex;
+    flex-direction: column; /* stacked on mobile */
+    gap: 20px;
+}
+
+.plan-cards .card {
+    background-color: #FDFCE8; /* light cream */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card-img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover; /* prevents warping */
+}
+
+.card-content {
+    padding: 1rem;
+}
+
+.card-content h4 {
+    margin-bottom: 0.5rem;
+    color: #006400;
+}
+
+.card-content p {
+    margin-bottom: 1rem;
+    color: #000000;
+}
+
+.card-content button {
+    background-color: #006400;
+    color: #FFFDD0;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card-content button:hover {
+    background-color: #228B22;
+}
+
+/* Desktop Plan Cards */
+@media (min-width: 768px) {
+    .plan-cards {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .plan-cards .card {
+        flex: 0 0 48%; /* two cards per row */
+    }
+}
+
+/* ==============================
+   Footer
+============================== */
+footer {
+    background-color: #006400;
+    color: #FFFDD0;
+    text-align: center;
+    padding: 1rem;
+}
+
+footer p {
+    margin: 0;
+}
+/* Social Media Icons */
+.footer{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
